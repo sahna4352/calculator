@@ -8,7 +8,7 @@ def calculate_math(a,b,operator="+"):
     elif operator=='/':
         return a/b
     else:
-        print("error")
+        print("invalid")
 
 a=int(input("enter a:"))
 b=int(input("enter b:"))
